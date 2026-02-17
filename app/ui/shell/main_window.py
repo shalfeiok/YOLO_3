@@ -9,6 +9,7 @@ from PySide6.QtCore import QByteArray, Qt
 from PySide6.QtGui import QAction, QCloseEvent, QKeySequence
 from PySide6.QtWidgets import QHBoxLayout, QMainWindow, QStatusBar, QStackedWidget, QWidget
 
+from app.config import APP_VERSION
 from app.ui.components.command_palette import CommandPalette, run_id_to_tab
 from app.ui.infrastructure.settings import AppSettings
 from app.ui.theme.manager import THEME_DARK, THEME_LIGHT
@@ -32,7 +33,7 @@ class MainWindow(QMainWindow):
         super().__init__()
         self._settings = settings
         self._container = container
-        self.setWindowTitle("YOLO Desktop Studio")
+        self.setWindowTitle(f"YOLO Desktop Studio — v{APP_VERSION}")
         self.setMinimumSize(900, 620)
         self.resize(1200, 800)
 

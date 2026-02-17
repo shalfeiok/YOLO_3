@@ -5,6 +5,9 @@
 """
 from pathlib import Path
 
+# Application version (patch: 0.1.1, 0.1.2, 0.1.3 …)
+APP_VERSION = "0.1.1"
+
 # Base paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DATASET1 = PROJECT_ROOT / "dataset" / "dataset1"
