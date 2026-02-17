@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# YOLO / ML — тяжёлые артефакты (скачивайте отдельно или используйте Git LFS)
+*.pt
+*.onnx
+*.weights
+*.pth
+runs/
+
+# Архивы
+*.zip
+*.tar.gz
+*.rar
+
+# Локальные конфиги и секреты (при необходимости раскомментируйте)
+# .env
+# .env.local
+# *credentials*.json
+
+# Тесты и отчёты
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# DVC (если используете)
+.dvc/cache/

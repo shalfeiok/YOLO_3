@@ -1,0 +1,74 @@
+{
+  "backend_id": "d3dshot_pytorch",
+  "inference_engine": "ultralytics",
+  "opencv": {
+    "preview_max_w": 0,
+    "preview_max_h": 0,
+    "use_cuda_resize": true,
+    "capture_method": "gdi"
+  },
+  "d3dshot_pytorch": {
+    "preview_max_w": 0,
+    "preview_max_h": 0,
+    "use_d3dshot_capture": true,
+    "force_cpu": false,
+    "use_fp16": false,
+    "use_torchscript": false
+  },
+  "presets": [],
+  "onnx": {
+    "preview_max_w": 0,
+    "preview_max_h": 0,
+    "use_cuda_resize": true,
+    "execution_provider": "auto",
+    "use_directml": false,
+    "use_tensorrt": false
+  },
+  "use_custom_rendering": false,
+  "rendering_backend_id": "numpy",
+  "render_style": {
+    "box": {
+      "shape": "rect",
+      "fill": "none",
+      "fill_alpha": 0.3,
+      "color_by": "class",
+      "border_thickness": 2,
+      "thickness_by_conf": false,
+      "line_style": "solid",
+      "gradient_dir": "vertical"
+    },
+    "label": {
+      "show": true,
+      "show_confidence": true,
+      "show_tracker_id": false,
+      "show_class": true,
+      "background": true,
+      "outline": false,
+      "font_scale": 0.5,
+      "font_thickness": 1
+    },
+    "mask": {
+      "alpha": 0.4,
+      "color_by_class": true,
+      "show_contour": true,
+      "contour_thickness": 1
+    },
+    "keypoint": {
+      "point_radius": 4,
+      "show_lines": true,
+      "show_skeleton": true,
+      "confidence_threshold": 0.5
+    },
+    "tracking": {
+      "color_by_id": true,
+      "show_trail": false,
+      "trail_length": 30,
+      "trail_fading": true
+    },
+    "show_fps": false,
+    "show_debug_overlay": false,
+    "heatmap_alpha": 0.5,
+    "heatmap_colormap": "jet",
+    "pseudo_3d_bbox": false
+  }
+}

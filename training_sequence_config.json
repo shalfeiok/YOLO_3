@@ -1,0 +1,37 @@
+{
+  "order": [
+    "validate_datasets",
+    "build_yaml",
+    "clear_cache",
+    "train",
+    "post_validation",
+    "predict_valid",
+    "export_onnx"
+  ],
+  "step_settings": {
+    "validate_datasets": {
+      "enabled": true
+    },
+    "build_yaml": {
+      "enabled": true
+    },
+    "clear_cache": {
+      "enabled": true
+    },
+    "train": {
+      "enabled": true,
+      "plots": true,
+      "val": true,
+      "save_period": 0
+    },
+    "post_validation": {
+      "enabled": true
+    },
+    "predict_valid": {
+      "enabled": true
+    },
+    "export_onnx": {
+      "enabled": false
+    }
+  }
+}
